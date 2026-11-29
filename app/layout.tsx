@@ -17,9 +17,9 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Dinesh Padhi | Software Developer",
+  title: "Dinesh Padhi | Software Developer | Full Stack Developer",
   description:
-    "Portfolio of Dinesh Padhi, a Software Developer with ~1.5 years of experience building responsive web applications using React.js, Next.js, and TypeScript. Featured projects include JUMP Revenue Intelligence Platform and Hoshi HRMS.",
+    "Portfolio of Dinesh Padhi, a Software Developer experienced in building scalable web applications using React.js, Next.js, TypeScript, and Node.js. Featured projects include the Multi-Tenant HRMS Platform and Revenue Intelligence Platform.",
   keywords: [
     "Dinesh Padhi",
     "Software Developer",
@@ -36,19 +36,28 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Dinesh Padhi", url: "https://github.com/Dinesh-171" }],
   creator: "Dinesh Padhi",
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/icon.png", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
   openGraph: {
-    title: "Dinesh Padhi | Software Developer",
+    title: "Dinesh Padhi | Software Developer | Full Stack Developer",
     description:
-      "Portfolio of Dinesh Padhi, a Software Developer with ~1.5 years of experience building responsive web applications using React.js, Next.js, and TypeScript. Featured projects include JUMP and Hoshi HRMS.",
+      "Portfolio of Dinesh Padhi, a Software Developer experienced in building scalable web applications using React.js, Next.js, TypeScript, and Node.js. Featured projects include the Multi-Tenant HRMS Platform and Revenue Intelligence Platform.",
     type: "website",
     siteName: "Dinesh Padhi Portfolio",
     locale: "en_IN",
   },
   twitter: {
     card: "summary",
-    title: "Dinesh Padhi | Software Developer",
+    title: "Dinesh Padhi | Software Developer | Full Stack Developer",
     description:
-      "Portfolio of Dinesh Padhi, a Software Developer with ~1.5 years of experience building responsive web applications using React.js, Next.js, and TypeScript.",
+      "Portfolio of Dinesh Padhi, a Software Developer experienced in building scalable web applications using React.js, Next.js, TypeScript, and Node.js.",
   },
   robots: {
     index: true,

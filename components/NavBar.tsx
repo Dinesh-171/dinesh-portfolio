@@ -16,8 +16,9 @@ const NAV_LINKS: readonly NavLinkItem[] = [
   { label: "Skills", href: "#skills" },
   { label: "Services", href: "#services" },
   { label: "About", href: "#about" },
+  { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },
-  { label: "Resume", href: "/Dinesh-Padhi-Resume.pdf", external: true },
+  { label: "Resume", href: "/Dinesh_Padhi_Resume.pdf", external: true },
 ] as const;
 
 export default function NavBar() {

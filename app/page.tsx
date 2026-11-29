@@ -11,20 +11,48 @@ import Link from "next/link";
 
 const PROJECTS = [
   {
-    title: "JUMP",
-    subtitle: "Revenue Intelligence Platform",
+    title: "Multi-Tenant HRMS Platform",
+    subtitle: "Human Resource Management System",
+    role: "Frontend Developer",
+    company: "Neural IT Pvt Ltd",
+    period: "June 2026 – Present",
+    framework: "React.js",
+    statusLabel: "Professional Project",
+    description:
+      "Contributing to the development of a multi-tenant HRMS platform supporting enterprise personnel workflows, real-time application updates, and AI-powered business process automations.",
+    contributions: [
+      "Contributing to the development of a multi-tenant HRMS platform using React.js and TypeScript.",
+      "Implementing WebSocket-based functionality for real-time application updates.",
+      "Exploring and integrating AI-powered features using LLM APIs to enhance application workflows and automate business processes.",
+      "Integrating RESTful APIs and managing application data with efficient asynchronous data-fetching patterns.",
+      "Participating in code reviews, pull requests, sprint planning, and CI/CD workflows.",
+    ],
+    technologies: [
+      "React.js",
+      "TypeScript",
+      "WebSockets",
+      "REST APIs",
+      "AI / LLM APIs",
+      "Node.js",
+      "Tailwind CSS",
+    ],
+  },
+  {
+    title: "Revenue Intelligence Platform",
+    subtitle: "Analytics & Sales Intelligence Platform",
     role: "Software Developer",
     company: "Tech Sierra Pvt Ltd",
     period: "June 2025 – May 2026",
     framework: "Next.js",
     statusLabel: "Professional Project",
     description:
-      "Contributed to a SaaS revenue intelligence platform delivering sales pipeline metrics and analytics dashboards for business teams.",
+      "Contributed to the development of a SaaS revenue intelligence platform delivering sales pipeline metrics and analytics dashboards for business teams.",
     contributions: [
-      "Engineered data-driven dashboards and responsive analytics interfaces using Next.js and TypeScript.",
-      "Integrated REST APIs with TanStack Query to manage server-side caching, pagination, and data synchronization.",
-      "Implemented secure authentication and session management flows using Clerk.",
-      "Collaborated within an agile team through sprint planning, task estimation, and peer code reviews.",
+      "Contributed to the development of a Revenue Intelligence Platform using Next.js and TypeScript.",
+      "Developed responsive dashboards, navigations, and reusable UI components.",
+      "Integrated RESTful APIs using TanStack Query for efficient data fetching, caching, and state management.",
+      "Implemented authentication and protected application workflows using Clerk authentication.",
+      "Managed source code using GitHub and supported application deployments through Cloudflare.",
     ],
     technologies: [
       "Next.js",
@@ -36,73 +64,56 @@ const PROJECTS = [
       "REST APIs",
     ],
   },
-  {
-    title: "Hoshi HRMS",
-    subtitle: "Human Resource Management System",
-    role: "Frontend Developer",
-    company: "Neural IT Pvt Ltd",
-    period: "June 2026 – Present",
-    framework: "React.js",
-    statusLabel: "Professional Project",
-    description:
-      "Developing frontend modules for an enterprise human resource management system supporting internal personnel operations.",
-    contributions: [
-      "Built a reusable library of modular React components and custom hooks to standardize UI patterns.",
-      "Optimized client-side rendering performance through memoization and code-splitting across heavy views.",
-      "Integrated WebSocket connections to enable real-time notifications and live status updates.",
-      "Delivered ongoing production support, defect triaging, and iterative UI enhancements.",
-    ],
-    technologies: [
-      "React.js",
-      "TypeScript",
-      "Custom Hooks",
-      "WebSockets",
-      "Performance Optimization",
-      "Node.js",
-      "Tailwind CSS",
-    ],
-  },
 ] as const;
 
 const SKILL_CATEGORIES = [
   {
+    title: "Languages",
+    skills: ["JavaScript", "TypeScript", "Python", "Java"],
+  },
+  {
     title: "Frontend",
     skills: [
-      "JavaScript",
-      "TypeScript",
       "React.js",
       "Next.js",
       "HTML5",
       "CSS3",
       "Tailwind CSS",
+      "Bootstrap",
     ],
   },
   {
     title: "Backend",
-    skills: ["Node.js", "Express.js", "REST API Integration"],
+    skills: [
+      "Node.js",
+      "Express.js",
+      "REST API Development & Integration",
+    ],
   },
   {
-    title: "State Management & Authentication",
-    skills: ["TanStack Query", "Clerk Authentication"],
+    title: "State Management",
+    skills: ["Redux Toolkit", "Context API", "TanStack Query"],
+  },
+  {
+    title: "Authentication",
+    skills: ["Clerk", "JWT", "OAuth"],
   },
   {
     title: "Databases",
-    skills: ["MongoDB", "SQL", "MySQL", "PostgreSQL"],
+    skills: ["MongoDB", "MySQL", "PostgreSQL", "SQL"],
   },
   {
-    title: "Tools & Workflow",
+    title: "Tools",
     skills: ["Git", "GitHub", "Postman", "Docker", "CI/CD"],
   },
   {
-    title: "Additional & Practices",
+    title: "Practices",
     skills: [
-      "Python",
-      "Java",
-      "Code Reviews",
+      "Pull Requests",
+      "Reusable Components",
       "Performance Optimization",
-      "Testing",
       "Debugging",
-      "Sprint Planning",
+      "Code Reviews",
     ],
   },
 ] as const;
@@ -112,29 +123,52 @@ const EXPERIENCES = [
     role: "Frontend Developer",
     company: "Neural IT Pvt Ltd",
     period: "June 2026 – Present",
-    project: "Hoshi HRMS — Human Resource Management System",
+    project: "Multi-Tenant HRMS Platform",
     framework: "React.js",
     isCurrent: true,
     responsibilities: [
-      "Developed reusable UI components and custom hooks to standardize front-end patterns.",
-      "Worked on runtime performance optimization and WebSocket-based real-time functionality.",
-      "Provided continuous production support and resolved live application defects.",
-      "Translated complex business requirements into maintainable, production-ready software features.",
+      "Contributing to the development of a multi-tenant HRMS platform using React.js.",
+      "Implementing WebSocket-based functionality for real-time application updates.",
+      "Exploring and integrating AI-powered features using LLM APIs to enhance application workflows and automate business processes.",
+      "Integrating RESTful APIs and managing application data with efficient asynchronous data-fetching patterns.",
+      "Participating in code reviews, pull requests, sprint planning, and CI/CD workflows.",
     ],
   },
   {
     role: "Software Developer",
     company: "Tech Sierra Pvt Ltd",
     period: "June 2025 – May 2026",
-    project: "JUMP — Revenue Intelligence Platform",
+    project: "Revenue Intelligence Platform",
     framework: "Next.js",
     isCurrent: false,
     responsibilities: [
-      "Developed data-driven analytics dashboards and core responsive frontend features.",
-      "Integrated backend REST APIs using TanStack Query for caching and state synchronization.",
-      "Implemented secure authentication and session management using Clerk.",
-      "Collaborated actively across engineering teams through code reviews, CI/CD, and sprint planning.",
+      "Contributed to the development of a Revenue Intelligence Platform using Next.js and TypeScript.",
+      "Developed responsive dashboards, navigations, and reusable UI components.",
+      "Integrated RESTful APIs using TanStack Query for efficient data fetching and state management.",
+      "Implemented authentication and protected application workflows using Clerk authentication.",
+      "Managed source code using GitHub and supported application deployments through Cloudflare.",
     ],
+  },
+] as const;
+
+const EDUCATION = [
+  {
+    degree: "Bachelor of Science (B.Sc.) in Computer Science",
+    institution: "Smt. CHM College, Ulhasnagar",
+    period: "2022–2025",
+    score: "CGPA: 9.3/10",
+  },
+  {
+    degree: "Higher Secondary Certificate (HSC)",
+    institution: "R.K.T College, Ulhasnagar",
+    period: "2022",
+    score: "Percentage: 79.33%",
+  },
+  {
+    degree: "Secondary School Certificate (SSC)",
+    institution: "Chetna English High School, Kalyan",
+    period: "2020",
+    score: "Percentage: 90.20%",
   },
 ] as const;
 
@@ -351,23 +385,21 @@ export default function HomePage() {
               </h1>
               <p className="font-heading text-xl font-medium text-text-secondary sm:text-2xl">
                 Software Developer{" "}
-                <span className="text-mint">/</span>{" "}
-                Frontend &amp; Full Stack
+                <span className="text-mint">|</span>{" "}
+                Full Stack Developer
               </p>
             </div>
 
             {/* Introduction */}
             <p className="font-sans text-base leading-relaxed text-text-secondary sm:text-lg max-w-xl">
-              I build clean, performant web applications with around 1.5 years of
-              professional experience. My focus is on React and Next.js frontends backed
-              by Node.js APIs — delivered with accessible UI and maintainable code.
+              Software Developer experienced in building scalable web applications using React.js, Next.js, TypeScript, and Node.js. Skilled in full-stack development, REST API integration, authentication, database management, real-time features, and AI integration. Focused on writing clean, maintainable code and delivering high-performance software solutions.
             </p>
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-3">
               <Button href="#projects">View Projects</Button>
               <Button
-                href="/Dinesh-Padhi-Resume.pdf"
+                href="/Dinesh_Padhi_Resume.pdf"
                 external
                 variant="secondary"
               >
@@ -623,23 +655,26 @@ export default function HomePage() {
               {/* Narrative column */}
               <div className="lg:col-span-7 flex flex-col gap-5 text-sm sm:text-base leading-relaxed text-text-secondary">
                 <p>
-                  I am a software developer with approximately 1.5 years of professional experience
-                  specializing in <span className="text-text-primary font-medium">React.js</span> and{" "}
-                  <span className="text-text-primary font-medium">Next.js</span>. Throughout my work,
-                  I have contributed to production products including{" "}
-                  <span className="text-text-primary font-medium">JUMP</span>, a Revenue Intelligence Platform,
-                  and <span className="text-text-primary font-medium">Hoshi HRMS</span>, a Human Resource Management System.
+                  Software Developer experienced in building scalable web applications using{" "}
+                  <span className="text-text-primary font-medium">React.js</span>,{" "}
+                  <span className="text-text-primary font-medium">Next.js</span>,{" "}
+                  <span className="text-text-primary font-medium">TypeScript</span>, and{" "}
+                  <span className="text-text-primary font-medium">Node.js</span>. Throughout my work,
+                  I have contributed to production applications including a{" "}
+                  <span className="text-text-primary font-medium">Multi-Tenant HRMS Platform</span> and a{" "}
+                  <span className="text-text-primary font-medium">Revenue Intelligence Platform</span>.
                 </p>
 
                 <p>
-                  My day-to-day engineering includes developing reusable UI components, integrating
-                  REST APIs, building application features, optimizing runtime performance, and
-                  collaborating with cross-functional teams to deliver dependable software.
+                  Skilled in full-stack development, REST API integration, authentication, database
+                  management, real-time features, and AI integration. My day-to-day engineering includes
+                  developing responsive UI components, managing application data with asynchronous
+                  data fetching, and implementing WebSocket connections and LLM APIs for automated, real-time workflows.
                 </p>
 
                 <p>
-                  I enjoy solving practical problems, writing maintainable code, exploring modern web
-                  technologies, and building clean, useful digital experiences that serve real user needs.
+                  Focused on writing clean, maintainable code and delivering high-performance software
+                  solutions through code reviews, pull requests, sprint planning, and CI/CD workflows.
                 </p>
 
                 {/* Core focus pills */}
@@ -660,8 +695,8 @@ export default function HomePage() {
               <div className="lg:col-span-5 flex flex-col gap-4">
                 <div className="rounded-xl border border-white/[0.08] bg-surface p-5 sm:p-6 transition-all duration-200 hover:border-mint/30 hover:bg-[#161c28]">
                   <div className="flex items-center justify-between pb-2">
-                    <span className="font-heading text-2xl sm:text-3xl font-bold text-mint">
-                      1.5+ Years
+                    <span className="font-heading text-xl sm:text-2xl font-bold text-mint">
+                      Enterprise &amp; SaaS
                     </span>
                     <span className="h-2 w-2 rounded-full bg-mint" aria-hidden="true" />
                   </div>
@@ -703,6 +738,49 @@ export default function HomePage() {
                   </p>
                 </div>
               </div>
+            </div>
+          </div>
+        </Container>
+
+        <div aria-hidden="true" className="w-full border-t border-white/[0.05]" />
+
+        {/* ── Education ── */}
+        <Container
+          as="section"
+          id="education"
+          className="scroll-mt-20 py-20 sm:py-28"
+        >
+          <div className="flex flex-col gap-12 sm:gap-14">
+            <SectionHeading
+              eyebrow="Education"
+              heading="Education"
+              description="Academic qualifications and credentials in Computer Science."
+            />
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {EDUCATION.map((edu) => (
+                <article
+                  key={edu.degree}
+                  className="flex flex-col justify-between gap-4 rounded-xl border border-white/[0.08] bg-surface p-6 sm:p-7 transition-all duration-200 hover:border-mint/30 hover:bg-[#161c28]"
+                >
+                  <div className="flex flex-col gap-3">
+                    <div className="flex items-center justify-between gap-2 border-b border-white/[0.06] pb-3">
+                      <span className="rounded border border-mint/30 bg-mint/10 px-2.5 py-0.5 font-mono text-xs font-medium text-mint">
+                        {edu.score}
+                      </span>
+                      <span className="font-mono text-xs text-text-secondary">
+                        {edu.period}
+                      </span>
+                    </div>
+                    <h3 className="font-heading text-base sm:text-lg font-semibold text-text-primary">
+                      {edu.degree}
+                    </h3>
+                    <p className="font-sans text-sm text-text-secondary">
+                      {edu.institution}
+                    </p>
+                  </div>
+                </article>
+              ))}
             </div>
           </div>
         </Container>
