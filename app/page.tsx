@@ -19,22 +19,21 @@ const PROJECTS = [
     framework: "React.js",
     statusLabel: "Professional Project",
     description:
-      "Contributing to the development of a multi-tenant HRMS platform supporting enterprise personnel workflows, real-time application updates, and AI-powered business process automations.",
+      "Contributing to the development of a multi-tenant HRMS platform supporting enterprise personnel workflows, real-time application updates, and AI-powered workflow automations.",
     contributions: [
-      "Contributing to the development of a multi-tenant HRMS platform using React.js and TypeScript.",
+      "Contributing to the development of a multi-tenant HRMS platform using React.js.",
       "Implementing WebSocket-based functionality for real-time application updates.",
-      "Exploring and integrating AI-powered features using LLM APIs to enhance application workflows and automate business processes.",
-      "Integrating RESTful APIs and managing application data with efficient asynchronous data-fetching patterns.",
-      "Participating in code reviews, pull requests, sprint planning, and CI/CD workflows.",
+      "Exploring and integrating AI-powered features to enhance application capabilities.",
+      "Integrated REST APIs and explored LLM-based AI features to improve application workflows.",
+      "Participated in code reviews, pull request, sprint planning and CI/CD workflows.",
     ],
     technologies: [
       "React.js",
-      "TypeScript",
       "WebSockets",
+      "AI Integration",
+      "LLM",
       "REST APIs",
-      "AI / LLM APIs",
-      "Node.js",
-      "Tailwind CSS",
+      "CI/CD",
     ],
   },
   {
@@ -49,19 +48,18 @@ const PROJECTS = [
       "Contributed to the development of a SaaS revenue intelligence platform delivering sales pipeline metrics and analytics dashboards for business teams.",
     contributions: [
       "Contributed to the development of a Revenue Intelligence Platform using Next.js and TypeScript.",
-      "Developed responsive dashboards, navigations, and reusable UI components.",
-      "Integrated RESTful APIs using TanStack Query for efficient data fetching, caching, and state management.",
+      "Developed responsive dashboards, navigations and reusable UI components.",
+      "Integrated RESTful APIs using TanStack Query for efficient data fetching and state management.",
       "Implemented authentication and protected application workflows using Clerk authentication.",
       "Managed source code using GitHub and supported application deployments through Cloudflare.",
     ],
     technologies: [
       "Next.js",
-      "React.js",
       "TypeScript",
       "TanStack Query",
       "Clerk",
-      "Tailwind CSS",
-      "REST APIs",
+      "Cloudflare",
+      "GitHub",
     ],
   },
 ] as const;
@@ -89,6 +87,10 @@ const SKILL_CATEGORIES = [
       "Express.js",
       "REST API Development & Integration",
     ],
+  },
+  {
+    title: "AI",
+    skills: ["Prompt Engineering", "AI Integration", "LLM"],
   },
   {
     title: "State Management",
@@ -129,9 +131,9 @@ const EXPERIENCES = [
     responsibilities: [
       "Contributing to the development of a multi-tenant HRMS platform using React.js.",
       "Implementing WebSocket-based functionality for real-time application updates.",
-      "Exploring and integrating AI-powered features using LLM APIs to enhance application workflows and automate business processes.",
-      "Integrating RESTful APIs and managing application data with efficient asynchronous data-fetching patterns.",
-      "Participating in code reviews, pull requests, sprint planning, and CI/CD workflows.",
+      "Exploring and integrating AI-powered features to enhance application capabilities.",
+      "Integrated REST APIs and explored LLM-based AI features to improve application workflows.",
+      "Participated in code reviews, pull request, sprint planning and CI/CD workflows.",
     ],
   },
   {
@@ -143,7 +145,7 @@ const EXPERIENCES = [
     isCurrent: false,
     responsibilities: [
       "Contributed to the development of a Revenue Intelligence Platform using Next.js and TypeScript.",
-      "Developed responsive dashboards, navigations, and reusable UI components.",
+      "Developed responsive dashboards, navigations and reusable UI components.",
       "Integrated RESTful APIs using TanStack Query for efficient data fetching and state management.",
       "Implemented authentication and protected application workflows using Clerk authentication.",
       "Managed source code using GitHub and supported application deployments through Cloudflare.",
@@ -151,11 +153,20 @@ const EXPERIENCES = [
   },
 ] as const;
 
+const CERTIFICATIONS = [
+  {
+    title: "Node.js Backend Development",
+    issuer: "Physics Wallah (PW)",
+    credentialUrl:
+      "https://drive.google.com/file/d/12cSUD-UiDdqbzeOTt6pIkpVuNyOqpPZx/view?usp=drivesdk",
+  },
+] as const;
+
 const EDUCATION = [
   {
     degree: "Bachelor of Science (B.Sc.) in Computer Science",
     institution: "Smt. CHM College, Ulhasnagar",
-    period: "2022–2025",
+    period: "2022 – 2025",
     score: "CGPA: 9.3/10",
   },
   {
@@ -744,6 +755,61 @@ export default function HomePage() {
 
         <div aria-hidden="true" className="w-full border-t border-white/[0.05]" />
 
+        {/* Thin divider */}
+        <div aria-hidden="true" className="w-full border-t border-white/[0.05]" />
+
+        {/* ── Certifications ── */}
+        <Container
+          as="section"
+          id="certifications"
+          className="scroll-mt-20 py-20 sm:py-28"
+        >
+          <div className="flex flex-col gap-12 sm:gap-14">
+            <SectionHeading
+              eyebrow="Certifications"
+              heading="Certifications"
+              description="Professional certifications and credentials demonstrating backend and full-stack capabilities."
+            />
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {CERTIFICATIONS.map((cert) => (
+                <article
+                  key={cert.title}
+                  className="flex flex-col justify-between gap-6 rounded-xl border border-white/[0.08] bg-surface p-6 sm:p-7 transition-all duration-200 hover:border-mint/30 hover:bg-[#161c28]"
+                >
+                  <div className="flex flex-col gap-3">
+                    <div className="flex items-center justify-between gap-2 border-b border-white/[0.06] pb-3">
+                      <span className="rounded border border-mint/30 bg-mint/10 px-2.5 py-0.5 font-mono text-xs font-medium text-mint">
+                        Verified Credential
+                      </span>
+                      <span className="font-mono text-xs text-text-secondary">
+                        PW
+                      </span>
+                    </div>
+                    <h3 className="font-heading text-lg font-semibold text-text-primary">
+                      {cert.title}
+                    </h3>
+                    <p className="font-sans text-sm text-text-secondary">
+                      {cert.issuer}
+                    </p>
+                  </div>
+
+                  <div>
+                    <Button
+                      href={cert.credentialUrl}
+                      external
+                      variant="secondary"
+                      className="w-full text-xs py-2"
+                    >
+                      View Certificate
+                    </Button>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </Container>
+
         {/* ── Education ── */}
         <Container
           as="section"
@@ -821,6 +887,50 @@ export default function HomePage() {
                 <GitHubIcon />
                 GitHub
               </Button>
+            </div>
+
+            {/* Location & phone */}
+            <div className="flex flex-wrap items-center gap-6 pt-1 font-mono text-sm text-text-secondary">
+              <span className="flex items-center gap-2">
+                <svg
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="text-mint"
+                >
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Kalyan, Maharashtra
+              </span>
+              <a
+                href="tel:+919321756195"
+                className="flex items-center gap-2 transition-colors hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint rounded"
+              >
+                <svg
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="text-mint"
+                >
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                (+91) 9321756195
+              </a>
             </div>
 
             {/* Plain-text email for screen readers and copy-paste */}
