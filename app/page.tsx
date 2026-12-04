@@ -94,7 +94,7 @@ const SKILL_CATEGORIES = [
   },
   {
     title: "State Management",
-    skills: ["Redux Toolkit", "Context API", "TanStack Query"],
+    skills: ["Redux Toolkit", "Context API", "TanStack Query", "Hooks"],
   },
   {
     title: "Authentication",
@@ -102,11 +102,11 @@ const SKILL_CATEGORIES = [
   },
   {
     title: "Databases",
-    skills: ["MongoDB", "MySQL", "PostgreSQL", "SQL"],
+    skills: ["MongoDB", "MySQL", "PostgreSQL", "SQL", "Redis"],
   },
   {
     title: "Tools",
-    skills: ["Git", "GitHub", "Postman", "Docker", "CI/CD"],
+    skills: ["Git", "GitHub", "Postman", "Docker", "CI/CD", "AWS"],
   },
   {
     title: "Practices",

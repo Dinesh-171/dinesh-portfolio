@@ -45,7 +45,7 @@ export default function NavBar() {
         </Link>
 
         {/* Desktop links */}
-        <ul className="hidden items-center gap-3.5 md:flex lg:gap-6" role="list">
+        <ul className="hidden items-center lg:flex lg:gap-6" role="list">
           {NAV_LINKS.map(({ label, href, external }) => (
             <li key={label}>
               <Link
@@ -70,7 +70,7 @@ export default function NavBar() {
           aria-expanded={menuOpen}
           aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
           onClick={() => setMenuOpen((prev) => !prev)}
-          className="flex md:hidden items-center justify-center rounded p-1.5 text-text-secondary transition-colors hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
+          className="flex lg:hidden items-center justify-center rounded p-1.5 text-text-secondary transition-colors hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
         >
           {/* Hamburger / close icon */}
           <svg
@@ -105,7 +105,7 @@ export default function NavBar() {
       {menuOpen && (
         <div
           id="mobile-menu"
-          className="border-t border-white/[0.06] bg-bg md:hidden"
+          className="border-t border-white/[0.06] bg-bg lg:hidden"
         >
           <ul
             className="flex flex-col px-4 py-4 sm:px-6"
